@@ -34,7 +34,7 @@ enum StorageBudgetCategory: String, CaseIterable, Codable, Sendable {
 
 struct StorageBudget: Codable, Equatable, Sendable {
     static let preferencesKey = "settings.storageBudget.v1"
-    static let allowedMB = 500...100_000
+    static let allowedMB = 50...100_000
     var enabled = false
     var automatic = false
     var limitMB = 5_000
