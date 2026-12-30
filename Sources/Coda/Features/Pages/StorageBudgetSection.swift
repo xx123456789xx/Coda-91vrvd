@@ -27,7 +27,7 @@ struct StorageBudgetSection: View {
                     if let value { model.acceptBudgetMeasurement(value) }
                 }
             if controller.policy.enabled {
-                Stepper(value: $controller.policy.limitMB, in: StorageBudget.allowedMB, step: 500) {
+                Stepper(value: $controller.policy.limitMB, in: StorageBudget.allowedMB, step: 50) {
                     LabeledContent("总占用上限", value: format(controller.policy.limitBytes))
                 }
                 summary
